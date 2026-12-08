@@ -61,7 +61,7 @@ analytics:
   google:
     id: # fill in your Google Analytics ID
   goatcounter:
-    id: # fill in your GoatCounter ID
+    id: falconyu # GoatCounter site code
   umami:
     id: # fill in your Umami ID
     domain: # fill in your Umami domain
@@ -69,7 +69,7 @@ analytics:
     id: # fill in your Matomo ID
     domain: # fill in your Matomo domain
   cloudflare:
-    id: # TODO: 填入 Cloudflare Web Analytics token（留空时不加载统计脚本）
+    id: # 未使用（GoatCounter 已启用）
   fathom:
     id: # fill in your Fathom Site ID
 
